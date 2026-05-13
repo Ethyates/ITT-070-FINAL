@@ -1,0 +1,154 @@
+[
+    {
+        "po_number": "PO1001",
+        "vendor_id": "V002",
+        "date_created": "2026-04-22",
+        "items": [
+            {
+                "product_id": "MTG1001",
+                "quantity": 8,
+                "unit_cost": 59.99
+            },
+            {
+                "product_id": "MTG1002",
+                "quantity": 72,
+                "unit_cost": 5.49
+            }
+        ],
+        "total_cost": 875.2,
+        "status": "RECEIVED"
+    },
+    {
+        "po_number": "PO1002",
+        "vendor_id": "V006",
+        "date_created": "2026-04-25",
+        "items": [
+            {
+                "product_id": "ACC5001",
+                "quantity": 24,
+                "unit_cost": 12.99
+            },
+            {
+                "product_id": "ACC5002",
+                "quantity": 20,
+                "unit_cost": 7.99
+            }
+        ],
+        "total_cost": 471.56,
+        "status": "RECEIVED"
+    },
+    {
+        "po_number": "PO1003",
+        "vendor_id": "V005",
+        "date_created": "2026-04-28",
+        "items": [
+            {
+                "product_id": "MNG7001",
+                "quantity": 8,
+                "unit_cost": 14.99
+            },
+            {
+                "product_id": "MNG7004",
+                "quantity": 6,
+                "unit_cost": 11.99
+            }
+        ],
+        "total_cost": 191.86,
+        "status": "RECEIVED"
+    },
+    {
+        "po_number": "PO1004",
+        "vendor_id": "V002",
+        "date_created": "2026-05-02",
+        "items": [
+            {
+                "product_id": "MTG1005",
+                "quantity": 6,
+                "unit_cost": 289.99
+            },
+            {
+                "product_id": "MTG1006",
+                "quantity": 8,
+                "unit_cost": 79.99
+            }
+        ],
+        "total_cost": 2379.86,
+        "status": "OPEN"
+    },
+    {
+        "po_number": "PO1005",
+        "vendor_id": "V007",
+        "date_created": "2026-05-03",
+        "items": [
+            {
+                "product_id": "MTG2003",
+                "quantity": 3,
+                "unit_cost": 39.99
+            },
+            {
+                "product_id": "MTG2005",
+                "quantity": 2,
+                "unit_cost": 74.99
+            }
+        ],
+        "total_cost": 269.95,
+        "status": "OPEN"
+    },
+    {
+        "po_number": "PO1006",
+        "vendor_id": "V001",
+        "date_created": "2026-05-04",
+        "items": [
+            {
+                "product_id": "PKM3002",
+                "quantity": 6,
+                "unit_cost": 119.99
+            },
+            {
+                "product_id": "PKM3003",
+                "quantity": 10,
+                "unit_cost": 49.99
+            }
+        ],
+        "total_cost": 1219.84,
+        "status": "OPEN"
+    },
+    {
+        "po_number": "PO1007",
+        "vendor_id": "V003",
+        "date_created": "2026-05-05",
+        "items": [
+            {
+                "product_id": "YGO4002",
+                "quantity": 8,
+                "unit_cost": 89.99
+            },
+            {
+                "product_id": "YGO4003",
+                "quantity": 48,
+                "unit_cost": 6.99
+            }
+        ],
+        "total_cost": 1055.44,
+        "status": "OPEN"
+    },
+    {
+        "po_number": "PO1008",
+        "vendor_id": "V004",
+        "date_created": "2026-05-06",
+        "items": [
+            {
+                "product_id": "FIG6001",
+                "quantity": 4,
+                "unit_cost": 64.99
+            },
+            {
+                "product_id": "FIG6002",
+                "quantity": 2,
+                "unit_cost": 129.99
+            }
+        ],
+        "total_cost": 519.94,
+        "status": "OPEN"
+    }
+]

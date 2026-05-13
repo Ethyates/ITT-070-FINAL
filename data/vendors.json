@@ -1,0 +1,58 @@
+[
+    {
+        "vendor_id": "V001",
+        "name": "Lotus Gate TCG Wholesale",
+        "contact_name": "Mara Kline",
+        "phone": "217-555-1001",
+        "email": "orders@lotusgatetcg.com",
+        "address": "Bloomington, IL"
+    },
+    {
+        "vendor_id": "V002",
+        "name": "Turtle Shell Distribution",
+        "contact_name": "Casey Jones",
+        "phone": "217-555-1002",
+        "email": "restock@turtleshelldist.com",
+        "address": "Chicago, IL"
+    },
+    {
+        "vendor_id": "V003",
+        "name": "Duel Nexus Supply Co.",
+        "contact_name": "Rina Kaiba",
+        "phone": "217-555-1003",
+        "email": "sales@duelnexus.com",
+        "address": "Indianapolis, IN"
+    },
+    {
+        "vendor_id": "V004",
+        "name": "Sakura Figure Imports",
+        "contact_name": "Emi Tanaka",
+        "phone": "217-555-1004",
+        "email": "imports@sakurafigures.com",
+        "address": "St. Louis, MO"
+    },
+    {
+        "vendor_id": "V005",
+        "name": "Retro Manga Collective",
+        "contact_name": "Jon Mercer",
+        "phone": "217-555-1005",
+        "email": "catalog@retromanga.com",
+        "address": "Columbus, OH"
+    },
+    {
+        "vendor_id": "V006",
+        "name": "Shield Wall Accessories",
+        "contact_name": "Nora Vale",
+        "phone": "217-555-1006",
+        "email": "wholesale@shieldwallacc.com",
+        "address": "Peoria, IL"
+    },
+    {
+        "vendor_id": "V007",
+        "name": "Local Trade-In Program",
+        "contact_name": "Store Counter",
+        "phone": "217-555-1007",
+        "email": "tradeins@arcaneshelf.com",
+        "address": "Mattoon, IL"
+    }
+]

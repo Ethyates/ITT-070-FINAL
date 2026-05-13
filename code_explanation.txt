@@ -1,0 +1,19 @@
+How are products stored in your program?
+
+Products are stored in a list of Product objects while the program is running. Each Product object contains information such as product ID, name, category, quantity, reorder level, reorder quantity, unit price, vendor ID, active status, and rarity or type. When the program saves data, each Product object is converted into a dictionary and written to products.json. When the program starts again, the dictionaries from products.json are converted back into Product objects.
+
+How are purchase orders connected to vendors and products?
+
+Purchase orders are connected to vendors through the vendor ID. Each PurchaseOrder object stores one vendor ID to show which vendor the order belongs to. Purchase orders are connected to products through the items list. Each item in that list stores a product ID, quantity ordered, and unit cost, so the program can find the matching product when needed.
+
+How does receiving a shipment change inventory?
+
+When a shipment is received, the program first searches for the purchase order by PO number. It checks that the purchase order exists and that it has not already been received. Then it loops through the items in the purchase order, finds each matching product, and adds the ordered quantity to the product's current quantity. After that, the purchase order status is changed to RECEIVED and transaction log entries are created.
+
+How does your JSON save/load process work?
+
+The JSON save/load process is handled in file_manager.py. The program saves products, vendors, purchase orders, and transactions into separate JSON files in the data folder. Before saving, each object is converted to a dictionary using its to_dict() method. When loading, each dictionary is converted back into an object using that class's from_dict() method.
+
+What is one bug you fixed and how did you fix it?
+
+One bug I fixed was the possibility of receiving the same purchase order more than once. If that happened, the inventory quantities would be added again and the stock levels would become incorrect. I fixed this by checking the purchase order status before changing inventory. If the status is already RECEIVED, the function returns a warning message and does not update the products.

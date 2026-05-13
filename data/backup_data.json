@@ -1,0 +1,666 @@
+{
+    "products": [
+        {
+            "product_id": "MTG1001",
+            "name": "MTG TMNT Turtle Power Commander Deck",
+            "category": "Sealed MTG Product",
+            "quantity": 6,
+            "reorder_level": 5,
+            "reorder_quantity": 12,
+            "unit_price": 59.99,
+            "vendor_id": "V002",
+            "active": true,
+            "rarity_or_type": "Commander Deck"
+        },
+        {
+            "product_id": "MTG1002",
+            "name": "MTG TMNT Play Booster Pack",
+            "category": "Sealed MTG Product",
+            "quantity": 42,
+            "reorder_level": 24,
+            "reorder_quantity": 72,
+            "unit_price": 5.49,
+            "vendor_id": "V002",
+            "active": true,
+            "rarity_or_type": "Booster Pack"
+        },
+        {
+            "product_id": "MTG1003",
+            "name": "MTG TMNT Play Booster Box",
+            "category": "Sealed MTG Product",
+            "quantity": 5,
+            "reorder_level": 4,
+            "reorder_quantity": 8,
+            "unit_price": 149.99,
+            "vendor_id": "V002",
+            "active": true,
+            "rarity_or_type": "Booster Box"
+        },
+        {
+            "product_id": "MTG1004",
+            "name": "MTG TMNT Collector Booster Pack",
+            "category": "Sealed MTG Product",
+            "quantity": 11,
+            "reorder_level": 8,
+            "reorder_quantity": 24,
+            "unit_price": 27.99,
+            "vendor_id": "V002",
+            "active": true,
+            "rarity_or_type": "Collector Booster"
+        },
+        {
+            "product_id": "MTG1005",
+            "name": "MTG TMNT Collector Booster Box",
+            "category": "Sealed MTG Product",
+            "quantity": 2,
+            "reorder_level": 3,
+            "reorder_quantity": 6,
+            "unit_price": 289.99,
+            "vendor_id": "V002",
+            "active": true,
+            "rarity_or_type": "Collector Booster Box"
+        },
+        {
+            "product_id": "MTG1006",
+            "name": "Heroes in a Half Shell Showcase Bundle",
+            "category": "Sealed MTG Product",
+            "quantity": 4,
+            "reorder_level": 4,
+            "reorder_quantity": 8,
+            "unit_price": 79.99,
+            "vendor_id": "V002",
+            "active": true,
+            "rarity_or_type": "Bundle"
+        },
+        {
+            "product_id": "MTG2001",
+            "name": "Leonardo, Sewer Sensei Foil Single",
+            "category": "MTG Singles",
+            "quantity": 3,
+            "reorder_level": 2,
+            "reorder_quantity": 3,
+            "unit_price": 34.99,
+            "vendor_id": "V007",
+            "active": true,
+            "rarity_or_type": "Foil Mythic"
+        },
+        {
+            "product_id": "MTG2002",
+            "name": "Raphael, Reckless Bruiser Showcase Single",
+            "category": "MTG Singles",
+            "quantity": 2,
+            "reorder_level": 2,
+            "reorder_quantity": 3,
+            "unit_price": 29.99,
+            "vendor_id": "V007",
+            "active": true,
+            "rarity_or_type": "Showcase Rare"
+        },
+        {
+            "product_id": "MTG2003",
+            "name": "Donatello, Tech Savant Extended Art",
+            "category": "MTG Singles",
+            "quantity": 1,
+            "reorder_level": 2,
+            "reorder_quantity": 3,
+            "unit_price": 39.99,
+            "vendor_id": "V007",
+            "active": true,
+            "rarity_or_type": "Extended Art"
+        },
+        {
+            "product_id": "MTG2004",
+            "name": "Michelangelo, Party Dude Foil Single",
+            "category": "MTG Singles",
+            "quantity": 4,
+            "reorder_level": 2,
+            "reorder_quantity": 3,
+            "unit_price": 24.99,
+            "vendor_id": "V007",
+            "active": true,
+            "rarity_or_type": "Foil Rare"
+        },
+        {
+            "product_id": "MTG2005",
+            "name": "Shredder, Foot Clan Master Borderless",
+            "category": "MTG Singles",
+            "quantity": 1,
+            "reorder_level": 1,
+            "reorder_quantity": 2,
+            "unit_price": 74.99,
+            "vendor_id": "V007",
+            "active": true,
+            "rarity_or_type": "Borderless Mythic"
+        },
+        {
+            "product_id": "MTG2006",
+            "name": "Splinter, Wise Mentor Showcase Single",
+            "category": "MTG Singles",
+            "quantity": 2,
+            "reorder_level": 1,
+            "reorder_quantity": 2,
+            "unit_price": 49.99,
+            "vendor_id": "V007",
+            "active": true,
+            "rarity_or_type": "Showcase Mythic"
+        },
+        {
+            "product_id": "MTG2007",
+            "name": "Rhystic Study Commander Staple",
+            "category": "MTG Singles",
+            "quantity": 3,
+            "reorder_level": 2,
+            "reorder_quantity": 4,
+            "unit_price": 38.99,
+            "vendor_id": "V007",
+            "active": true,
+            "rarity_or_type": "Commander Staple"
+        },
+        {
+            "product_id": "MTG2008",
+            "name": "Cyclonic Rift Commander Staple",
+            "category": "MTG Singles",
+            "quantity": 2,
+            "reorder_level": 2,
+            "reorder_quantity": 4,
+            "unit_price": 31.99,
+            "vendor_id": "V007",
+            "active": true,
+            "rarity_or_type": "Commander Staple"
+        },
+        {
+            "product_id": "PKM3001",
+            "name": "Pok\u00e9mon Scarlet & Violet Booster Pack",
+            "category": "Pokemon TCG",
+            "quantity": 60,
+            "reorder_level": 24,
+            "reorder_quantity": 72,
+            "unit_price": 4.49,
+            "vendor_id": "V001",
+            "active": true,
+            "rarity_or_type": "Booster Pack"
+        },
+        {
+            "product_id": "PKM3002",
+            "name": "Pok\u00e9mon 151 Ultra Premium Collection",
+            "category": "Pokemon TCG",
+            "quantity": 3,
+            "reorder_level": 3,
+            "reorder_quantity": 6,
+            "unit_price": 119.99,
+            "vendor_id": "V001",
+            "active": true,
+            "rarity_or_type": "Premium Collection"
+        },
+        {
+            "product_id": "PKM3003",
+            "name": "Paldean Fates Elite Trainer Box",
+            "category": "Pokemon TCG",
+            "quantity": 9,
+            "reorder_level": 5,
+            "reorder_quantity": 10,
+            "unit_price": 49.99,
+            "vendor_id": "V001",
+            "active": true,
+            "rarity_or_type": "Elite Trainer Box"
+        },
+        {
+            "product_id": "YGO4001",
+            "name": "Yu-Gi-Oh Blue-Eyes Structure Deck",
+            "category": "Yu-Gi-Oh TCG",
+            "quantity": 14,
+            "reorder_level": 6,
+            "reorder_quantity": 12,
+            "unit_price": 12.99,
+            "vendor_id": "V003",
+            "active": true,
+            "rarity_or_type": "Structure Deck"
+        },
+        {
+            "product_id": "YGO4002",
+            "name": "Yu-Gi-Oh Rarity Collection Booster Box",
+            "category": "Yu-Gi-Oh TCG",
+            "quantity": 4,
+            "reorder_level": 4,
+            "reorder_quantity": 8,
+            "unit_price": 89.99,
+            "vendor_id": "V003",
+            "active": true,
+            "rarity_or_type": "Booster Box"
+        },
+        {
+            "product_id": "YGO4003",
+            "name": "Yu-Gi-Oh Quarter Century Bonanza Pack",
+            "category": "Yu-Gi-Oh TCG",
+            "quantity": 31,
+            "reorder_level": 18,
+            "reorder_quantity": 48,
+            "unit_price": 6.99,
+            "vendor_id": "V003",
+            "active": true,
+            "rarity_or_type": "Booster Pack"
+        },
+        {
+            "product_id": "ACC5001",
+            "name": "Dragon Shield Matte Black Sleeves",
+            "category": "Card Accessories",
+            "quantity": 18,
+            "reorder_level": 12,
+            "reorder_quantity": 24,
+            "unit_price": 12.99,
+            "vendor_id": "V006",
+            "active": true,
+            "rarity_or_type": "Sleeves"
+        },
+        {
+            "product_id": "ACC5002",
+            "name": "Clear Perfect Fit Inner Sleeves",
+            "category": "Card Accessories",
+            "quantity": 9,
+            "reorder_level": 10,
+            "reorder_quantity": 20,
+            "unit_price": 7.99,
+            "vendor_id": "V006",
+            "active": true,
+            "rarity_or_type": "Inner Sleeves"
+        },
+        {
+            "product_id": "ACC5003",
+            "name": "Ultimate Guard Boulder Deck Box",
+            "category": "Card Accessories",
+            "quantity": 7,
+            "reorder_level": 6,
+            "reorder_quantity": 12,
+            "unit_price": 14.99,
+            "vendor_id": "V006",
+            "active": true,
+            "rarity_or_type": "Deck Box"
+        },
+        {
+            "product_id": "ACC5004",
+            "name": "Ultra Pro 9-Pocket Binder",
+            "category": "Card Accessories",
+            "quantity": 5,
+            "reorder_level": 5,
+            "reorder_quantity": 10,
+            "unit_price": 24.99,
+            "vendor_id": "V006",
+            "active": true,
+            "rarity_or_type": "Binder"
+        },
+        {
+            "product_id": "ACC5005",
+            "name": "BCW 3200 Count Storage Box",
+            "category": "Card Accessories",
+            "quantity": 16,
+            "reorder_level": 8,
+            "reorder_quantity": 20,
+            "unit_price": 6.99,
+            "vendor_id": "V006",
+            "active": true,
+            "rarity_or_type": "Storage"
+        },
+        {
+            "product_id": "FIG6001",
+            "name": "Cowboy Bebop Spike Spiegel Figure",
+            "category": "Anime Figures",
+            "quantity": 2,
+            "reorder_level": 2,
+            "reorder_quantity": 4,
+            "unit_price": 64.99,
+            "vendor_id": "V004",
+            "active": true,
+            "rarity_or_type": "Scale Figure"
+        },
+        {
+            "product_id": "FIG6002",
+            "name": "Berserk Guts Black Swordsman Figure",
+            "category": "Anime Figures",
+            "quantity": 1,
+            "reorder_level": 1,
+            "reorder_quantity": 2,
+            "unit_price": 129.99,
+            "vendor_id": "V004",
+            "active": true,
+            "rarity_or_type": "Premium Figure"
+        },
+        {
+            "product_id": "MNG7001",
+            "name": "Berserk Volume 1",
+            "category": "Manga & Light Novels",
+            "quantity": 6,
+            "reorder_level": 3,
+            "reorder_quantity": 8,
+            "unit_price": 14.99,
+            "vendor_id": "V005",
+            "active": true,
+            "rarity_or_type": "Manga Volume"
+        },
+        {
+            "product_id": "MNG7002",
+            "name": "Trigun Volume 1",
+            "category": "Manga & Light Novels",
+            "quantity": 4,
+            "reorder_level": 3,
+            "reorder_quantity": 6,
+            "unit_price": 13.99,
+            "vendor_id": "V005",
+            "active": true,
+            "rarity_or_type": "Manga Volume"
+        },
+        {
+            "product_id": "MNG7003",
+            "name": "Yu Yu Hakusho Volume 1",
+            "category": "Manga & Light Novels",
+            "quantity": 5,
+            "reorder_level": 3,
+            "reorder_quantity": 6,
+            "unit_price": 11.99,
+            "vendor_id": "V005",
+            "active": true,
+            "rarity_or_type": "Manga Volume"
+        },
+        {
+            "product_id": "MNG7004",
+            "name": "Fullmetal Alchemist Volume 1",
+            "category": "Manga & Light Novels",
+            "quantity": 7,
+            "reorder_level": 3,
+            "reorder_quantity": 6,
+            "unit_price": 11.99,
+            "vendor_id": "V005",
+            "active": true,
+            "rarity_or_type": "Manga Volume"
+        },
+        {
+            "product_id": "MNG7005",
+            "name": "Hellsing Volume 1",
+            "category": "Manga & Light Novels",
+            "quantity": 3,
+            "reorder_level": 3,
+            "reorder_quantity": 6,
+            "unit_price": 12.99,
+            "vendor_id": "V005",
+            "active": true,
+            "rarity_or_type": "Manga Volume"
+        }
+    ],
+    "vendors": [
+        {
+            "vendor_id": "V001",
+            "name": "Lotus Gate TCG Wholesale",
+            "contact_name": "Mara Kline",
+            "phone": "217-555-1001",
+            "email": "orders@lotusgatetcg.com",
+            "address": "Bloomington, IL"
+        },
+        {
+            "vendor_id": "V002",
+            "name": "Turtle Shell Distribution",
+            "contact_name": "Casey Jones",
+            "phone": "217-555-1002",
+            "email": "restock@turtleshelldist.com",
+            "address": "Chicago, IL"
+        },
+        {
+            "vendor_id": "V003",
+            "name": "Duel Nexus Supply Co.",
+            "contact_name": "Rina Kaiba",
+            "phone": "217-555-1003",
+            "email": "sales@duelnexus.com",
+            "address": "Indianapolis, IN"
+        },
+        {
+            "vendor_id": "V004",
+            "name": "Sakura Figure Imports",
+            "contact_name": "Emi Tanaka",
+            "phone": "217-555-1004",
+            "email": "imports@sakurafigures.com",
+            "address": "St. Louis, MO"
+        },
+        {
+            "vendor_id": "V005",
+            "name": "Retro Manga Collective",
+            "contact_name": "Jon Mercer",
+            "phone": "217-555-1005",
+            "email": "catalog@retromanga.com",
+            "address": "Columbus, OH"
+        },
+        {
+            "vendor_id": "V006",
+            "name": "Shield Wall Accessories",
+            "contact_name": "Nora Vale",
+            "phone": "217-555-1006",
+            "email": "wholesale@shieldwallacc.com",
+            "address": "Peoria, IL"
+        },
+        {
+            "vendor_id": "V007",
+            "name": "Local Trade-In Program",
+            "contact_name": "Store Counter",
+            "phone": "217-555-1007",
+            "email": "tradeins@arcaneshelf.com",
+            "address": "Mattoon, IL"
+        }
+    ],
+    "purchase_orders": [
+        {
+            "po_number": "PO1001",
+            "vendor_id": "V002",
+            "date_created": "2026-04-22",
+            "items": [
+                {
+                    "product_id": "MTG1001",
+                    "quantity": 8,
+                    "unit_cost": 59.99
+                },
+                {
+                    "product_id": "MTG1002",
+                    "quantity": 72,
+                    "unit_cost": 5.49
+                }
+            ],
+            "total_cost": 875.2,
+            "status": "RECEIVED"
+        },
+        {
+            "po_number": "PO1002",
+            "vendor_id": "V006",
+            "date_created": "2026-04-25",
+            "items": [
+                {
+                    "product_id": "ACC5001",
+                    "quantity": 24,
+                    "unit_cost": 12.99
+                },
+                {
+                    "product_id": "ACC5002",
+                    "quantity": 20,
+                    "unit_cost": 7.99
+                }
+            ],
+            "total_cost": 471.56,
+            "status": "RECEIVED"
+        },
+        {
+            "po_number": "PO1003",
+            "vendor_id": "V005",
+            "date_created": "2026-04-28",
+            "items": [
+                {
+                    "product_id": "MNG7001",
+                    "quantity": 8,
+                    "unit_cost": 14.99
+                },
+                {
+                    "product_id": "MNG7004",
+                    "quantity": 6,
+                    "unit_cost": 11.99
+                }
+            ],
+            "total_cost": 191.86,
+            "status": "RECEIVED"
+        },
+        {
+            "po_number": "PO1004",
+            "vendor_id": "V002",
+            "date_created": "2026-05-02",
+            "items": [
+                {
+                    "product_id": "MTG1005",
+                    "quantity": 6,
+                    "unit_cost": 289.99
+                },
+                {
+                    "product_id": "MTG1006",
+                    "quantity": 8,
+                    "unit_cost": 79.99
+                }
+            ],
+            "total_cost": 2379.86,
+            "status": "OPEN"
+        },
+        {
+            "po_number": "PO1005",
+            "vendor_id": "V007",
+            "date_created": "2026-05-03",
+            "items": [
+                {
+                    "product_id": "MTG2003",
+                    "quantity": 3,
+                    "unit_cost": 39.99
+                },
+                {
+                    "product_id": "MTG2005",
+                    "quantity": 2,
+                    "unit_cost": 74.99
+                }
+            ],
+            "total_cost": 269.95,
+            "status": "OPEN"
+        },
+        {
+            "po_number": "PO1006",
+            "vendor_id": "V001",
+            "date_created": "2026-05-04",
+            "items": [
+                {
+                    "product_id": "PKM3002",
+                    "quantity": 6,
+                    "unit_cost": 119.99
+                },
+                {
+                    "product_id": "PKM3003",
+                    "quantity": 10,
+                    "unit_cost": 49.99
+                }
+            ],
+            "total_cost": 1219.84,
+            "status": "OPEN"
+        },
+        {
+            "po_number": "PO1007",
+            "vendor_id": "V003",
+            "date_created": "2026-05-05",
+            "items": [
+                {
+                    "product_id": "YGO4002",
+                    "quantity": 8,
+                    "unit_cost": 89.99
+                },
+                {
+                    "product_id": "YGO4003",
+                    "quantity": 48,
+                    "unit_cost": 6.99
+                }
+            ],
+            "total_cost": 1055.44,
+            "status": "OPEN"
+        },
+        {
+            "po_number": "PO1008",
+            "vendor_id": "V004",
+            "date_created": "2026-05-06",
+            "items": [
+                {
+                    "product_id": "FIG6001",
+                    "quantity": 4,
+                    "unit_cost": 64.99
+                },
+                {
+                    "product_id": "FIG6002",
+                    "quantity": 2,
+                    "unit_cost": 129.99
+                }
+            ],
+            "total_cost": 519.94,
+            "status": "OPEN"
+        }
+    ],
+    "transactions": [
+        {
+            "transaction_id": "TX0001",
+            "timestamp": "2026-04-22 10:15:00",
+            "action_type": "CREATE_PO",
+            "product_id": "MTG1001",
+            "quantity_change": 0,
+            "note": "PO1001 ordered 8 units."
+        },
+        {
+            "transaction_id": "TX0002",
+            "timestamp": "2026-04-22 10:16:00",
+            "action_type": "CREATE_PO",
+            "product_id": "MTG1002",
+            "quantity_change": 0,
+            "note": "PO1001 ordered 72 units."
+        },
+        {
+            "transaction_id": "TX0003",
+            "timestamp": "2026-04-23 15:30:00",
+            "action_type": "RECEIVE_PO",
+            "product_id": "MTG1001",
+            "quantity_change": 8,
+            "note": "Received 8 units from PO1001."
+        },
+        {
+            "transaction_id": "TX0004",
+            "timestamp": "2026-04-23 15:31:00",
+            "action_type": "RECEIVE_PO",
+            "product_id": "MTG1002",
+            "quantity_change": 72,
+            "note": "Received 72 units from PO1001."
+        },
+        {
+            "transaction_id": "TX0005",
+            "timestamp": "2026-04-25 11:00:00",
+            "action_type": "CREATE_PO",
+            "product_id": "ACC5001",
+            "quantity_change": 0,
+            "note": "PO1002 ordered 24 units."
+        },
+        {
+            "transaction_id": "TX0006",
+            "timestamp": "2026-04-26 09:20:00",
+            "action_type": "RECEIVE_PO",
+            "product_id": "ACC5001",
+            "quantity_change": 24,
+            "note": "Received 24 units from PO1002."
+        },
+        {
+            "transaction_id": "TX0007",
+            "timestamp": "2026-05-02 13:10:00",
+            "action_type": "CREATE_PO",
+            "product_id": "MTG1005",
+            "quantity_change": 0,
+            "note": "PO1004 ordered 6 units."
+        },
+        {
+            "transaction_id": "TX0008",
+            "timestamp": "2026-05-03 14:05:00",
+            "action_type": "MANUAL_ADJUSTMENT",
+            "product_id": "MTG2005",
+            "quantity_change": -1,
+            "note": "Adjusted after high-end single sale."
+        }
+    ]
+}

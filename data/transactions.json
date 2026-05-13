@@ -1,0 +1,66 @@
+[
+    {
+        "transaction_id": "TX0001",
+        "timestamp": "2026-04-22 10:15:00",
+        "action_type": "CREATE_PO",
+        "product_id": "MTG1001",
+        "quantity_change": 0,
+        "note": "PO1001 ordered 8 units."
+    },
+    {
+        "transaction_id": "TX0002",
+        "timestamp": "2026-04-22 10:16:00",
+        "action_type": "CREATE_PO",
+        "product_id": "MTG1002",
+        "quantity_change": 0,
+        "note": "PO1001 ordered 72 units."
+    },
+    {
+        "transaction_id": "TX0003",
+        "timestamp": "2026-04-23 15:30:00",
+        "action_type": "RECEIVE_PO",
+        "product_id": "MTG1001",
+        "quantity_change": 8,
+        "note": "Received 8 units from PO1001."
+    },
+    {
+        "transaction_id": "TX0004",
+        "timestamp": "2026-04-23 15:31:00",
+        "action_type": "RECEIVE_PO",
+        "product_id": "MTG1002",
+        "quantity_change": 72,
+        "note": "Received 72 units from PO1001."
+    },
+    {
+        "transaction_id": "TX0005",
+        "timestamp": "2026-04-25 11:00:00",
+        "action_type": "CREATE_PO",
+        "product_id": "ACC5001",
+        "quantity_change": 0,
+        "note": "PO1002 ordered 24 units."
+    },
+    {
+        "transaction_id": "TX0006",
+        "timestamp": "2026-04-26 09:20:00",
+        "action_type": "RECEIVE_PO",
+        "product_id": "ACC5001",
+        "quantity_change": 24,
+        "note": "Received 24 units from PO1002."
+    },
+    {
+        "transaction_id": "TX0007",
+        "timestamp": "2026-05-02 13:10:00",
+        "action_type": "CREATE_PO",
+        "product_id": "MTG1005",
+        "quantity_change": 0,
+        "note": "PO1004 ordered 6 units."
+    },
+    {
+        "transaction_id": "TX0008",
+        "timestamp": "2026-05-03 14:05:00",
+        "action_type": "MANUAL_ADJUSTMENT",
+        "product_id": "MTG2005",
+        "quantity_change": -1,
+        "note": "Adjusted after high-end single sale."
+    }
+]
